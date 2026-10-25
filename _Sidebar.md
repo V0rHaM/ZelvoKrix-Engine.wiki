@@ -22,5 +22,5 @@
 
 **Проект**
 
-* [[Releases](https://github.com/V0rHaM/ZelvoKrix-Engine/releases)](https://github.com/V0rHaM/ZelvoKrix-Engine/releases)
-* [[Issues](https://github.com/V0rHaM/ZelvoKrix-Engine/issues)](https://github.com/V0rHaM/ZelvoKrix-Engine/issues)
+* [[Releases]](https://github.com/V0rHaM/ZelvoKrix-Engine/releases)
+* [[Issues]](https://github.com/V0rHaM/ZelvoKrix-Engine/issues)
