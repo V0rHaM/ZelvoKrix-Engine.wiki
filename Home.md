@@ -80,7 +80,3 @@
 ## Обратная связь
 
 Нашли ошибку или хотите предложить идею? Создайте [[Issue](https://github.com/V0rHaM/ZelvoKrix-Engine/issues)].
-
----
-
-Автор: V0rHaM
